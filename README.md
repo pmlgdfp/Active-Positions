@@ -6,9 +6,17 @@ Positions online and their frequencies.
 
 ![Active Positions](images/active-positions.png)
 
+## Install and use, in short
+
+1. Download [`Active-Positions-Setup.exe`](download/Active-Positions-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Active-Positions.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. The window appears on the radar. Type `.LFRPOS` and press <kbd>Enter</kbd> to close it or open it again.
+
+## Introduction
+
 ### What it is
 
-The **Active Positions** window shows the controllers online around you and their frequencies.
+The **Active Positions** window shows your position, the ones around you and the others of your country, with their frequencies.
 
 ### What it is for
 
@@ -71,6 +79,13 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 | **2** | **FREQ**: frequency. |
 | **3** | **Name**: position online. |
 
+### Where the list comes from
+
+| What you see | Meaning |
+|---|---|
+| Within your radar range | From EuroScope, at once. |
+| Farther away, in the same country | From the VATSIM network, every 15 or 30 seconds. |
+
 ## Step by step
 
 ### Opening and closing
@@ -78,6 +93,15 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 1. Type `.LFRPOS` and press <kbd>Enter</kbd>. The window appears.
 2. Drag the title bar to where you want it.
 3. Next time it opens in the same place, open or closed as you left it.
+
+### When you connect
+
+1. Your position appears in the list at once.
+2. The frequency of your position is marked as primary at once, if there is none yet. It is the one in the frequency list of EuroScope with your callsign.
+3. If you see `---.---`, that list does not have your callsign: choose the primary frequency by hand.
+
+> [!NOTE]
+> ATIS stations and observers are not in the list.
 
 ## Commands
 

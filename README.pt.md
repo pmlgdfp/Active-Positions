@@ -6,9 +6,17 @@ Posições ligadas e as frequências delas.
 
 ![Active Positions](images/active-positions.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`Active-Positions-Setup.exe`](download/Active-Positions-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Active-Positions.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. A janela aparece no radar. Escreve `.LFRPOS` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+## Introdução
+
 ### O que é
 
-A janela **Active Positions** mostra os controladores ligados à tua volta e as frequências.
+A janela **Active Positions** mostra a tua posição, as que estão à tua volta e as outras do teu país, com as frequências.
 
 ### Para que serve
 
@@ -71,6 +79,13 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 | **2** | **FREQ**: frequência. |
 | **3** | **Name**: posição ligada. |
 
+### De onde vem a lista
+
+| O que se vê | Significado |
+|---|---|
+| Ao alcance do teu radar | Do EuroScope, na hora. |
+| Mais longe, no mesmo país | Da rede VATSIM, de 15 em 15 ou de 30 em 30 segundos. |
+
 ## Passo a passo
 
 ### Abrir e fechar
@@ -78,6 +93,15 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 1. Escreve `.LFRPOS` e carrega em <kbd>Enter</kbd>. A janela aparece.
 2. Arrasta a barra de título para o sítio onde a queres.
 3. Da próxima vez abre no mesmo sítio, aberta ou fechada como a deixaste.
+
+### Ao ligares
+
+1. A tua posição aparece logo na lista.
+2. A frequência da tua posição fica logo marcada como primária, se ainda não houver nenhuma. É a que está na lista de frequências do EuroScope com o teu indicativo.
+3. Se vires `---.---`, essa lista não tem o teu indicativo: escolhe a frequência primária à mão.
+
+> [!NOTE]
+> As estações de ATIS e os observadores não entram na lista.
 
 ## Comandos
 
