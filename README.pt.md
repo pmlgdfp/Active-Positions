@@ -2,13 +2,15 @@
 
 Posições ligadas e as frequências delas.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Active-Positions-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Active-Positions/releases/latest) · [Manual em PDF](manual/Active-Positions-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Active-Positions/total?label=downloads)
 
 ![Active Positions](images/active-positions.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Active-Positions-Quick.exe`](download/Active-Positions-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Active-Positions-Quick.exe`](https://github.com/pmlgdfp/Active-Positions/releases/latest/download/Active-Positions-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRPOS` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -33,14 +35,14 @@ A janela **Active Positions** mostra a tua posição, as que estão à tua volta
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Active-Positions/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Active-Positions-Quick.exe`](download/Active-Positions-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Active-Positions-Setup.exe`](download/Active-Positions-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Active-Positions.zip`](download/Active-Positions.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Active-Positions.dll`](download/Active-Positions.dll?raw=true) | Só o plugin. |
+| [`Active-Positions-Quick.exe`](https://github.com/pmlgdfp/Active-Positions/releases/latest/download/Active-Positions-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Active-Positions-Setup.exe`](https://github.com/pmlgdfp/Active-Positions/releases/latest/download/Active-Positions-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Active-Positions.zip`](https://github.com/pmlgdfp/Active-Positions/releases/latest/download/Active-Positions.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Active-Positions.dll`](https://github.com/pmlgdfp/Active-Positions/releases/latest/download/Active-Positions.dll) | Só o plugin. |
 
 ### Rápido
 
